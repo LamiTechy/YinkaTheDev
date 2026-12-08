@@ -92,7 +92,7 @@ export function Hero() {
             </span>
           </h1>
 
-          <div className="pointer-events-none absolute right-0 top-0 w-[100px] rotate-[-4deg] sm:right-[2%] sm:w-[140px] md:right-[6%] md:w-[168px] min-[1680px]:right-[10%] min-[1680px]:w-[clamp(170px,12vw,236px)] min-[1680px]:rotate-[-7deg] min-[1680px]:z-20">
+          <div className="pointer-events-none absolute right-0 top-0 hidden w-[100px] rotate-[-4deg] sm:right-[2%] sm:block sm:w-[140px] md:right-[6%] md:w-[168px] min-[1680px]:right-[10%] min-[1680px]:w-[clamp(170px,12vw,236px)] min-[1680px]:rotate-[-7deg] min-[1680px]:z-20">
             <div className="overflow-hidden rounded-[6px] border border-white/12 bg-surface-2 shadow-[0_36px_70px_-28px_rgba(0,0,0,0.95)]">
               <Image
                 src={profile.portrait}
@@ -119,31 +119,59 @@ export function Hero() {
           </div>
 
           <div className="mt-8 md:mt-10">
-            <p className="text-[clamp(1.55rem,3.4vw,3rem)] font-medium leading-[1.03] tracking-[-0.035em] text-ink">
-              Soyemi Mujeeb.
-            </p>
-            <p className="mt-2 text-[clamp(0.98rem,1.4vw,1.25rem)] leading-snug text-ash">
-              Full-stack &amp; mobile app developer.
-            </p>
-            <p className="mt-5 max-w-[46ch] text-[15px] leading-relaxed text-ash md:text-base">
-              {profile.tagline}
-            </p>
+            <div className="flex items-start justify-between gap-4 sm:block">
+              <div className="min-w-0 flex-1">
+                <p className="text-[clamp(1.55rem,3.4vw,3rem)] font-medium leading-[1.03] tracking-[-0.035em] text-ink">
+                  Soyemi Mujeeb.
+                </p>
+                <p className="mt-2 text-[clamp(0.98rem,1.4vw,1.25rem)] leading-snug text-ash">
+                  Full-stack &amp; mobile app developer.
+                </p>
+                <p className="mt-5 max-w-[46ch] text-[15px] leading-relaxed text-ash md:text-base">
+                  {profile.tagline}
+                </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
-              <Magnetic>
-                <a
-                  href="#contact"
-                  className="inline-flex items-center gap-2 rounded-[5px] bg-accent px-5 py-3 font-mono text-[12px] font-medium text-void transition-colors hover:bg-ink"
-                >
-                  Let&rsquo;s talk ↗
-                </a>
-              </Magnetic>
-              <a
-                href="#work"
-                className="inline-flex items-center gap-2 rounded-[5px] border border-white/12 bg-white/[0.03] px-5 py-3 font-mono text-[12px] text-ink transition-colors hover:border-accent/60 hover:text-accent"
-              >
-                Selected work ↓
-              </a>
+                <div className="mt-8 flex flex-wrap items-center gap-3.5">
+                  <Magnetic>
+                    <a
+                      href="#contact"
+                      className="inline-flex items-center gap-2 rounded-[5px] bg-accent px-5 py-3 font-mono text-[12px] font-medium text-void transition-colors hover:bg-ink"
+                    >
+                      Let&rsquo;s talk ↗
+                    </a>
+                  </Magnetic>
+                  <a
+                    href="#work"
+                    className="inline-flex items-center gap-2 rounded-[5px] border border-white/12 bg-white/[0.03] px-5 py-3 font-mono text-[12px] text-ink transition-colors hover:border-accent/60 hover:text-accent"
+                  >
+                    Selected work ↓
+                  </a>
+                </div>
+              </div>
+
+              <div className="pointer-events-none relative w-[112px] shrink-0 rotate-[-4deg] sm:hidden">
+                <div className="overflow-hidden rounded-[6px] border border-white/12 bg-surface-2 shadow-[0_36px_70px_-28px_rgba(0,0,0,0.95)]">
+                  <Image
+                    src={profile.portrait}
+                    alt={profile.portraitAlt}
+                    width={640}
+                    height={800}
+                    priority
+                    sizes="112px"
+                    className="h-auto w-full grayscale-[18%] contrast-[1.05]"
+                  />
+                  <div className="flex items-center justify-between gap-2 border-t border-white/8 bg-surface-1 px-2 py-1.5">
+                    <span className="font-mono text-[8px] text-accent">
+                      YinkaTheDev
+                    </span>
+                    <span className="font-mono text-[8px] text-ash">LAGOS</span>
+                  </div>
+                </div>
+                <span
+                  className="absolute -left-3 -top-2.5 h-5 w-14 rotate-[-8deg] bg-accent/85"
+                  aria-hidden
+                />
+              </div>
             </div>
           </div>
         </div>

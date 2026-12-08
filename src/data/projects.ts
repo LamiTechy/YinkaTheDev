@@ -48,18 +48,17 @@ export const projects: Project[] = [
     googlePlay: "https://play.google.com/store/apps/details?id=com.example.app",
   },
   {
-    id: "studio-vilella",
+    id: "snug-bug",
     number: "03",
-    title: "Studio Vilella",
+    title: "Snug Bug",
     description:
-      "Women's fashion e-commerce store — curated collections, lookbooks and a mobile-first checkout.",
+      "Comfort-focused clothing store — product catalogue, drops, lookbook and Paystack checkout with nationwide shipping.",
     platform: "WEB",
-    year: "2024",
-    tech: ["Next.js", "Shopify", "Tailwind CSS", "Framer Motion"],
-    image: "/images/work/studio.jpg",
-    imageAlt:
-      "Studio Vilella women's fashion store — homepage screenshot",
-    liveUrl: "https://www.studiovillela.online/",
+    year: "2025",
+    tech: ["Next.js", "Tailwind CSS", "Paystack", "Sanity"],
+    image: "/images/work/snug.png",
+    imageAlt: "Snug Bug clothing store — homepage screenshot",
+    liveUrl: "https://snug-bug.vercel.app/",
   },
   {
     id: "mercycare-hospital",

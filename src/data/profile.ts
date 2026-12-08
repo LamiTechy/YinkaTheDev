@@ -58,7 +58,7 @@ export const profile = {
       "Soyemi Mujeeb, also known as YinkaTheDev, is a full-stack and mobile app developer in Nigeria building fast, polished web apps and iOS/Android apps for Africa and beyond.",
   },
 
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yinkathedev.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yinka-the-dev.vercel.app",
 } as const;
 
 export type Profile = typeof profile;
